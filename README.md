@@ -10,6 +10,7 @@ You can check my progress on my [LeetCode profile](https://leetcode.com/u/Akshay
 | [0001-two-sum](https://github.com/AkshayAshokCode/DSA-LeetCode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/AkshayAshokCode/DSA-LeetCode/tree/master/0035-search-insert-position) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AkshayAshokCode/DSA-LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0303-range-sum-query-immutable](https://github.com/AkshayAshokCode/DSA-LeetCode/tree/master/0303-range-sum-query-immutable) |
 ## Binary Search
 |  |
 | ------- |
@@ -23,4 +24,12 @@ You can check my progress on my [LeetCode profile](https://leetcode.com/u/Akshay
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/AkshayAshokCode/DSA-LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+## Design
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/AkshayAshokCode/DSA-LeetCode/tree/master/0303-range-sum-query-immutable) |
+## Prefix Sum
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/AkshayAshokCode/DSA-LeetCode/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->

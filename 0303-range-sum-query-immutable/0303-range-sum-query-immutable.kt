@@ -1,14 +1,14 @@
-class NumArray(val nums: IntArray) {
-     fun prefixArray(nums: IntArray): IntArray {
-        val prefArray = IntArray(nums.size + 1)
+class NumArray(nums: IntArray) {
+
+val prefArray = IntArray(nums.size + 1)
+init{
         prefArray[0] = 0
         for(i in nums.indices){
             prefArray[i+1] = prefArray[i] + nums[i]
         }
-        return prefArray
-    }
+}
+    
     fun sumRange(left: Int, right: Int): Int {
-        val prefArray = prefixArray(nums)
         val sum = prefArray[right + 1] - prefArray[left]
         return sum
     }

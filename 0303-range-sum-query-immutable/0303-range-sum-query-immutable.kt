@@ -2,6 +2,7 @@ class NumArray(nums: IntArray) {
 
 val prefArray = IntArray(nums.size + 1)
 init{
+        prefArray[0] = 0
         for(i in nums.indices){
             prefArray[i+1] = prefArray[i] + nums[i]
         }
